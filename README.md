@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Code-Level-Performance-Diagnostics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Code-Level-Performance-Diagnostics?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Code-Level-Performance-Diagnostics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Code-Level-Performance-Diagnostics?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Code-Level-Performance-Diagnostics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -63,78 +63,78 @@ The sector is **moderately concentrated at the enterprise tier**—dominated by 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   CNCF graduated distributed tracing platform for monitoring and troubleshooting complex microservices, correlating request spans with code-level latency bottlenecks.
 
-- **[FlameGraph (Brendan Gregg)](https://github.com/brendangregg/FlameGraph)** [![GitHub stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
+- **[FlameGraph (Brendan Gregg)](https://github.com/brendangregg/FlameGraph)** [![GitHub_Stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
   Canonical stack trace visualizer converting profiled call stacks from `perf`, eBPF, DTrace, and language profilers into interactive SVG flamegraphs.
 
-- **[py-spy](https://github.com/benfred/py-spy)** [![GitHub stars](https://img.shields.io/github/stars/benfred/py-spy?style=social&color=white)](https://github.com/benfred/py-spy/stargazers)  
+- **[py-spy](https://github.com/benfred/py-spy)** [![GitHub_Stars](https://img.shields.io/github/stars/benfred/py-spy?style=social&color=white)](https://github.com/benfred/py-spy/stargazers)  
   Sampling profiler for Python programs written in Rust that inspects live production Python processes and generates flamegraphs without modifying code or restarting.
 
-- **[Memray](https://github.com/bloomberg/memray)** [![GitHub stars](https://img.shields.io/github/stars/bloomberg/memray?style=social&color=white)](https://github.com/bloomberg/memray/stargazers)  
+- **[Memray](https://github.com/bloomberg/memray)** [![GitHub_Stars](https://img.shields.io/github/stars/bloomberg/memray?style=social&color=white)](https://github.com/bloomberg/memray/stargazers)  
   Bloomberg's open-source memory profiler for Python tracking allocations in Python code, native C/C++ extensions, and allocator calls with flamegraph reports.
 
-- **[Scalene](https://github.com/plasma-umass/scalene)** [![GitHub stars](https://img.shields.io/github/stars/plasma-umass/scalene?style=social&color=white)](https://github.com/plasma-umass/scalene/stargazers)  
+- **[Scalene](https://github.com/plasma-umass/scalene)** [![GitHub_Stars](https://img.shields.io/github/stars/plasma-umass/scalene?style=social&color=white)](https://github.com/plasma-umass/scalene/stargazers)  
   High-performance, line-level CPU, GPU, and memory profiler for Python distinguishing Python execution time from native C/library overhead.
 
-- **[Grafana Pyroscope](https://github.com/grafana/pyroscope)** [![GitHub stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
+- **[Grafana Pyroscope](https://github.com/grafana/pyroscope)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
   High-scale open-source continuous profiling platform storing and querying CPU, memory, and mutex flamegraphs across Go, Java, Python, Rust, .NET, and eBPF.
 
-- **[bpftrace](https://github.com/bpftrace/bpftrace)** [![GitHub stars](https://img.shields.io/github/stars/bpftrace/bpftrace?style=social&color=white)](https://github.com/bpftrace/bpftrace/stargazers)  
+- **[bpftrace](https://github.com/bpftrace/bpftrace)** [![GitHub_Stars](https://img.shields.io/github/stars/bpftrace/bpftrace?style=social&color=white)](https://github.com/bpftrace/bpftrace/stargazers)  
   High-level tracing language for Linux eBPF enabling custom on-the-fly kernel and user-space function latency histograms and stack diagnostics.
 
-- **[pprof (Google)](https://github.com/google/pprof)** [![GitHub stars](https://img.shields.io/github/stars/google/pprof?style=social&color=white)](https://github.com/google/pprof/stargazers)  
+- **[pprof (Google)](https://github.com/google/pprof)** [![GitHub_Stars](https://img.shields.io/github/stars/google/pprof?style=social&color=white)](https://github.com/google/pprof/stargazers)  
   Foundational visualization and analysis tool for profiling data, rendering interactive call graphs, top functions, and source-annotated disassembly.
 
-- **[async-profiler](https://github.com/async-profiler/async-profiler)** [![GitHub stars](https://img.shields.io/github/stars/async-profiler/async-profiler?style=social&color=white)](https://github.com/async-profiler/async-profiler/stargazers)  
+- **[async-profiler](https://github.com/async-profiler/async-profiler)** [![GitHub_Stars](https://img.shields.io/github/stars/async-profiler/async-profiler?style=social&color=white)](https://github.com/async-profiler/async-profiler/stargazers)  
   Low-overhead sampling CPU, allocation, wall-clock, and lock profiler for the JVM that avoids the Safepoint bias problem and outputs flamegraphs/JFR.
 
-- **[Gperftools (Google Performance Tools)](https://github.com/gperftools/gperftools)** [![GitHub stars](https://img.shields.io/github/stars/gperftools/gperftools?style=social&color=white)](https://github.com/gperftools/gperftools/stargazers)  
+- **[Gperftools (Google Performance Tools)](https://github.com/gperftools/gperftools)** [![GitHub_Stars](https://img.shields.io/github/stars/gperftools/gperftools?style=social&color=white)](https://github.com/gperftools/gperftools/stargazers)  
   High-performance multi-threaded `tcmalloc` implementation paired with CPU and heap-checking profilers for C/C++ services.
 
-- **[Perfetto](https://github.com/google/perfetto)** [![GitHub stars](https://img.shields.io/github/stars/google/perfetto?style=social&color=white)](https://github.com/google/perfetto/stargazers)  
+- **[Perfetto](https://github.com/google/perfetto)** [![GitHub_Stars](https://img.shields.io/github/stars/google/perfetto?style=social&color=white)](https://github.com/google/perfetto/stargazers)  
   Google's open-source production profiling and system-wide execution tracing suite with a high-performance timeline UI for multi-gigabyte traces.
 
-- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub_Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
   CNCF-incubating Kubernetes observability tool using eBPF to automatically collect continuous flamegraphs, full-body HTTP/SQL requests, and resource metrics without instrumentation.
 
-- **[Clinic.js](https://github.com/clinicjs/node-clinic)** [![GitHub stars](https://img.shields.io/github/stars/clinicjs/node-clinic?style=social&color=white)](https://github.com/clinicjs/node-clinic/stargazers)  
+- **[Clinic.js](https://github.com/clinicjs/node-clinic)** [![GitHub_Stars](https://img.shields.io/github/stars/clinicjs/node-clinic?style=social&color=white)](https://github.com/clinicjs/node-clinic/stargazers)  
   Open-source suite (`Doctor`, `Bubbleprof`, `Flame`, `HeapProfiler`) for diagnosing event-loop delays, async bottlenecks, and memory leaks in Node.js applications.
 
-- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+- **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
   High-volume, minimal-dependency distributed tracing backend that integrates seamlessly with Pyroscope for trace-to-profile exemplars.
 
-- **[Parca](https://github.com/parca-dev/parca)** [![GitHub stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+- **[Parca](https://github.com/parca-dev/parca)** [![GitHub_Stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
   Continuous profiling platform for analyzing CPU and memory usage down to the line number over time using eBPF (`parca-agent`) and pprof compatibility.
 
-- **[Bytehound](https://github.com/koute/bytehound)** [![GitHub stars](https://img.shields.io/github/stars/koute/bytehound?style=social&color=white)](https://github.com/koute/bytehound/stargazers)  
+- **[Bytehound](https://github.com/koute/bytehound)** [![GitHub_Stars](https://img.shields.io/github/stars/koute/bytehound?style=social&color=white)](https://github.com/koute/bytehound/stargazers)  
   High-performance memory profiler for Linux written in Rust that tracks every allocation with full backtraces to eliminate native memory leaks.
 
-- **[Tokio Console](https://github.com/tokio-rs/console)** [![GitHub stars](https://img.shields.io/github/stars/tokio-rs/console?style=social&color=white)](https://github.com/tokio-rs/console/stargazers)  
+- **[Tokio Console](https://github.com/tokio-rs/console)** [![GitHub_Stars](https://img.shields.io/github/stars/tokio-rs/console?style=social&color=white)](https://github.com/tokio-rs/console/stargazers)  
   Diagnostic and debugging tool for asynchronous Rust (`tokio`) applications, surfacing task-level poll durations, wakers, and async resource contention in real time.
 
-- **[Samply](https://github.com/mstange/samply)** [![GitHub stars](https://img.shields.io/github/stars/mstange/samply?style=social&color=white)](https://github.com/mstange/samply/stargazers)  
+- **[Samply](https://github.com/mstange/samply)** [![GitHub_Stars](https://img.shields.io/github/stars/mstange/samply?style=social&color=white)](https://github.com/mstange/samply/stargazers)  
   Command-line CPU profiler for macOS and Linux converting native symbolicated stack samples into the rich Firefox Profiler web UI.
 
-- **[Netflix Vector](https://github.com/Netflix/vector)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/vector?style=social&color=white)](https://github.com/Netflix/vector/stargazers)  
+- **[Netflix Vector](https://github.com/Netflix/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/vector?style=social&color=white)](https://github.com/Netflix/vector/stargazers)  
   On-host performance monitoring framework exposing high-resolution system, CPU, and eBPF flamegraph metrics in real time.
 
-- **[0x](https://github.com/davidmarkclements/0x)** [![GitHub stars](https://img.shields.io/github/stars/davidmarkclements/0x?style=social&color=white)](https://github.com/davidmarkclements/0x/stargazers)  
+- **[0x](https://github.com/davidmarkclements/0x)** [![GitHub_Stars](https://img.shields.io/github/stars/davidmarkclements/0x?style=social&color=white)](https://github.com/davidmarkclements/0x/stargazers)  
   Single-command Node.js profiling tool that generates interactive V8 flamegraphs to pinpoint hot JavaScript and native C++ code paths.
 
-- **[OpenTelemetry eBPF Profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-ebpf-profiler?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-ebpf-profiler/stargazers)  
+- **[OpenTelemetry eBPF Profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-ebpf-profiler?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-ebpf-profiler/stargazers)  
   Whole-system, cross-language continuous profiler donated by Elastic to OpenTelemetry, capturing mixed native and managed stack traces with <1% overhead.
 
-- **[rbspy](https://github.com/rbspy/rbspy)** [![GitHub stars](https://img.shields.io/github/stars/rbspy/rbspy?style=social&color=white)](https://github.com/rbspy/rbspy/stargazers)  
+- **[rbspy](https://github.com/rbspy/rbspy)** [![GitHub_Stars](https://img.shields.io/github/stars/rbspy/rbspy?style=social&color=white)](https://github.com/rbspy/rbspy/stargazers)  
   Low-overhead sampling CPU profiler for Ruby written in Rust, capable of attaching to running production Ruby processes safely.
 
-- **[Austin](https://github.com/P403n1x87/austin)** [![GitHub stars](https://img.shields.io/github/stars/P403n1x87/austin?style=social&color=white)](https://github.com/P403n1x87/austin/stargazers)  
+- **[Austin](https://github.com/P403n1x87/austin)** [![GitHub_Stars](https://img.shields.io/github/stars/P403n1x87/austin?style=social&color=white)](https://github.com/P403n1x87/austin/stargazers)  
   Zero-instrumentation frame stack sampler for CPython written in pure C, ideal for lightweight CPU and memory profiling in production.
 
-- **[Inferno](https://github.com/jonhoo/inferno)** [![GitHub stars](https://img.shields.io/github/stars/jonhoo/inferno?style=social&color=white)](https://github.com/jonhoo/inferno/stargazers)  
+- **[Inferno](https://github.com/jonhoo/inferno)** [![GitHub_Stars](https://img.shields.io/github/stars/jonhoo/inferno?style=social&color=white)](https://github.com/jonhoo/inferno/stargazers)  
   High-speed Rust port of the FlameGraph stack-collapsing and SVG rendering pipeline.
 
 **Frameworks for building custom systems**: Combine **Grafana Pyroscope** or **Parca**, **OpenTelemetry eBPF Profiler**, **async-profiler / py-spy**, and **Grafana Tempo** for end-to-end, line-level production diagnostics.
