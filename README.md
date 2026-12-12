@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Code-Level Diagnostics](https://dynatrace.com)**  
-
-  AI-powered deep code-level visibility automatically capturing method-level execution hotspots, thread contention, and slow SQL statements without code changes.
-
-
-
-- **[Datadog Continuous Profiler](https://datadoghq.com)**  
-
-  Always-on production profiler correlating CPU, wall-clock, memory allocation, and lock profiles directly with distributed APM traces and source lines.
-
-
-
-- **[New Relic CodeStream & Continuous Profiling](https://newrelic.com)**  
-
-  Full-stack observability platform uniting IDE code-level telemetry, eBPF continuous profiling, and method-level transaction traces.
-
-
-
-- **[Cisco AppDynamics](https://appdynamics.com)**  
-
-  Enterprise APM platform offering deep code-level transaction snapshots, call-graph diagnostics, and runtime memory leak detection for JVM and .NET workloads.
-
-
-
-- **[Sentry](https://sentry.io)**  
-
-  Developer-first error tracking and code-level performance monitoring platform featuring function-level continuous profiling, flamegraphs, and stack-trace diagnostics.
-
-
-
-- **[Lightrun](https://lightrun.com)**  
-
-  Developer observability platform enabling real-time dynamic logs, virtual breakpoints, and code-level performance metrics in live production without redeploys.
-
-
-
-- **[Rookout (Acquired by Dynatrace)](https://dynatrace.com)**  
-
-  Live production debugging solution allowing engineers to set non-breaking breakpoints and inspect live variable states and call stacks on the fly.
-
-
-
-- **[Polar Signals Cloud](https://polarsignals.com)**  
-
-  Managed continuous profiling platform powered by open-source Parca, delivering fleet-wide eBPF CPU and memory flamegraphs with minimal overhead.
-
-
-
-- **[Grafana Cloud Profiles (Pyroscope)](https://grafana.com)**  
-
-  Hosted continuous profiling service correlating line-level flamegraphs with metrics, logs, and distributed traces in Grafana.
-
-
-
-- **[Raygun APM & Crash Reporting](https://raygun.com)**  
-
-  Code-level performance diagnostics and crash reporting suite tracing slow requests directly to problematic methods and source commits.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Continuous Profiler](https://datadoghq.com)** | Always-on production profiler correlating CPU, wall-clock, memory allocation, and lock profiles directly with distributed APM traces and source lines. | Starts at **$19–$23/profiled host/month** standalone, or **$40–$48/host/month** bundled with APM Enterprise (includes 4 profiled containers/host). | **14-day free trial** with full feature access on a limited number of hosts (no permanent free tier). | ~$63B–$67B market cap (~$4.28B TTM revenue) |
+| **[Cisco AppDynamics](https://appdynamics.com)** | Enterprise APM platform offering deep code-level transaction snapshots, call-graph diagnostics, and runtime memory leak detection for JVM and .NET workloads. | Infrastructure starts at **$6/CPU core/month**; APM/Premium starts at **$33/CPU core/month**; Enterprise starts at **$50/CPU core/month** (billed annually). | **7-day to 30-day free trial** (7 days via AWS Marketplace; up to 30-day PoC via direct enterprise request). | Cisco: ~$63.3B FY26 annual revenue (~$66.9B TTM) |
+| **[Dynatrace Code-Level Diagnostics](https://dynatrace.com)** | AI-powered deep code-level visibility automatically capturing method-level execution hotspots, thread contention, and slow SQL statements without code changes. | Foundation & Discovery starts at **$7/host/month**; Infrastructure at **$29/host/month**; Full-Stack at **$58/8 GiB host/month** ($0.01/GiB-hour). | **15-day free trial** with full platform access in sandbox/playground environments (no permanent free tier). | ~$13B–$14B market cap (~$2.18B TTM revenue) |
+| **[Rookout (Acquired by Dynatrace)](https://dynatrace.com)** | Live production debugging solution allowing engineers to set non-breaking breakpoints and inspect live variable states and call stacks on the fly. | Embedded in Dynatrace DPS: **$3.60/container/month** ($0.005/container-hour) for code monitoring; Full-Stack from **$58/8 GiB host/month** with unlimited user seats. | **15-day free trial** of the unified Dynatrace platform (no permanent free tier). | Acquired by Dynatrace (~$13B–$14B market cap) |
+| **[Grafana Cloud Profiles (Pyroscope)](https://grafana.com)** | Hosted continuous profiling service correlating line-level flamegraphs with metrics, logs, and distributed traces in Grafana. | Pro plan starts at **$19/month** platform fee plus usage (metrics from $6.50/1k active series; logs from $0.05/GB processed). | **Free forever tier**: 10,000 active metric series, 50 GB logs/traces, **14-day retention**, 1 stack, community support. | Grafana Labs: ~$9B valuation (~$600M+ ARR) |
+| **[New Relic CodeStream & Continuous Profiling](https://newrelic.com)** | Full-stack observability platform uniting IDE code-level telemetry, eBPF continuous profiling, and method-level transaction traces. | Standard plan starts at **$10/month** for the first Full Platform user (**$99/month** per additional user, up to 5); data overage at **$0.40/GB**. | **Free forever tier**: **100 GB/month** telemetry ingest, **1 Full Platform user**, unlimited Basic users, 8-day retention, 500 synthetic checks/month. | ~$6.5B acquisition valuation (~$1B ARR) |
+| **[Sentry](https://sentry.io)** | Developer-first error tracking and code-level performance monitoring platform featuring function-level continuous profiling, flamegraphs, and stack-trace diagnostics. | Team plan starts at **$26/month** (billed annually; $29/month monthly) with unlimited users, 50k errors, 5M spans, 50 replays, and 5 GB logs. | **Free forever Developer tier**: **1 user**, **5,000 errors/month**, 5M spans, 50 session replays, and 5 GB logs (no PAYG overages). | ~$3B+ valuation (~$128M ARR est.) |
+| **[Polar Signals Cloud](https://polarsignals.com)** | Managed continuous profiling platform powered by open-source Parca, delivering fleet-wide eBPF CPU and memory flamegraphs with minimal overhead. | Pro tier starts at **$50 per 100 million samples/month** (pay-as-you-go) with unlimited collaborators and 30-day retention. | **14-day free trial** of the full Pro tier with **14-day data retention** and standard rate limits. | Acquired by Dash0 (~$1B valuation; Polar Signals pre-exit ~$25M–$50M est.) |
+| **[Lightrun](https://lightrun.com)** | Developer observability platform enabling real-time dynamic logs, virtual breakpoints, and code-level performance metrics in live production without redeploys. | Paid Pro/Enterprise plans scale per developer seat/active agent (estimated **$1,000+/developer/year** via marketplace/enterprise quotes). | **Free forever tier** for individual developers/sandbox testing (basic IDE debugging; excludes RBAC, audit logs, SSO/SCIM, and auto-investigations). | ~$250M–$500M valuation (~$5M–$10M ARR est.) |
+| **[Raygun APM & Crash Reporting](https://raygun.com)** | Code-level performance diagnostics and crash reporting suite tracing slow requests directly to problematic methods and source commits. | APM starts at **$80/month** (billed annually; ~$120/month monthly) including **100,000 reserved traces/month**, unlimited users & apps. | **14-day free trial** across APM, Crash Reporting, and RUM (no credit card required). | ~$14.5M ARR est. ($1.4M–$2M raised) |
 
 
 
